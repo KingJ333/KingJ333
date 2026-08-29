@@ -67,3 +67,5 @@ npm test
   header and bypass IP-based rate limiting entirely.
 - Replace the in-memory `DEMO_USERS` store in `src/routes/auth.js` with a
   real user lookup before using this in production.
+- `package-lock.json` isn't included on this branch; run `npm install` once
+  after checkout to regenerate it.
